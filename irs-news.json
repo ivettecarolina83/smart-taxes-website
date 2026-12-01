@@ -4,7 +4,7 @@
     "en": "https://www.irs.gov/newsroom",
     "es": "https://www.irs.gov/es/newsroom"
   },
-  "updated_at": "2026-11-24T22:25:57.956Z",
+  "updated_at": "2026-12-01T02:01:48.428Z",
   "locales": {
     "en": [
       {
@@ -14,16 +14,16 @@
         "url": "https://www.irs.gov/newsroom/irs-launches-new-mobile-app-expanding-digital-services-for-taxpayers"
       },
       {
+        "title": "IRS, Security Summit urge taxpayers, tax pros to “Pause. Verify. Report.”",
+        "date": "Nov. 30, 2026",
+        "summary": "The Internal Revenue Service and its Security Summit partners today launched the 11th annual National Tax Security Awareness Week, Nov. 30-Dec. 4.",
+        "url": "https://www.irs.gov/newsroom/irs-security-summit-urge-taxpayers-tax-pros-to-pause-verify-report"
+      },
+      {
         "title": "Interest rates increase for the first quarter of 2027",
         "date": "Nov. 24, 2026",
         "summary": "The Internal Revenue Service today announced that interest rates will increase for the calendar quarter beginning January 1, 2027.",
         "url": "https://www.irs.gov/newsroom/interest-rates-increase-for-the-first-quarter-of-2027"
-      },
-      {
-        "title": "IRS announces 2027 Tax Counseling for the Elderly and Volunteer Income Tax Assistance program grants",
-        "date": "Nov. 18, 2026",
-        "summary": "The Internal Revenue Service today announced $58 million in grants to organizations providing free federal tax return preparation, including 49 Tax Counseling for the Elderly and 282 Volunteer Income Tax Assistance applicants.",
-        "url": "https://www.irs.gov/newsroom/irs-announces-2027-tax-counseling-for-the-elderly-and-volunteer-income-tax-assistance-program-grants"
       }
     ],
     "es": [
@@ -34,16 +34,16 @@
         "url": "https://www.irs.gov/es/newsroom/irs-launches-new-mobile-app-expanding-digital-services-for-taxpayers"
       },
       {
+        "title": "El IRS y la Cumbre de Seguridad instan a contribuyentes y profesionales de impuestos a “Pausar. Verificar. Informar”",
+        "date": "30 de noviembre de 2026",
+        "summary": "El Servicio de Impuestos Internos y sus socios de la Cumbre de Seguridad lanzaron hoy la 11.ª edición anual de la Semana Nacional de Seguridad Tributaria, que se lleva a cabo del 30 de noviembre al 4 de diciembre.",
+        "url": "https://www.irs.gov/es/newsroom/irs-security-summit-urge-taxpayers-tax-pros-to-pause-verify-report"
+      },
+      {
         "title": "Interest rates increase for the first quarter of 2027",
         "date": "Nov. 24, 2026",
         "summary": "The Internal Revenue Service today announced that interest rates will increase for the calendar quarter beginning January 1, 2027.",
         "url": "https://www.irs.gov/newsroom/interest-rates-increase-for-the-first-quarter-of-2027"
-      },
-      {
-        "title": "IRS announces 2027 Tax Counseling for the Elderly and Volunteer Income Tax Assistance program grants",
-        "date": "Nov. 18, 2026",
-        "summary": "The Internal Revenue Service today announced $58 million in grants to organizations providing free federal tax return preparation, including 49 Tax Counseling for the Elderly and 282 Volunteer Income Tax Assistance applicants.",
-        "url": "https://www.irs.gov/newsroom/irs-announces-2027-tax-counseling-for-the-elderly-and-volunteer-income-tax-assistance-program-grants"
       }
     ]
   }
