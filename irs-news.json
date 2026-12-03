@@ -4,7 +4,7 @@
     "en": "https://www.irs.gov/newsroom",
     "es": "https://www.irs.gov/es/newsroom"
   },
-  "updated_at": "2026-12-01T02:01:48.428Z",
+  "updated_at": "2026-12-03T07:18:31.959Z",
   "locales": {
     "en": [
       {
@@ -14,16 +14,16 @@
         "url": "https://www.irs.gov/newsroom/irs-launches-new-mobile-app-expanding-digital-services-for-taxpayers"
       },
       {
-        "title": "IRS, Security Summit urge taxpayers, tax pros to “Pause. Verify. Report.”",
-        "date": "Nov. 30, 2026",
-        "summary": "The Internal Revenue Service and its Security Summit partners today launched the 11th annual National Tax Security Awareness Week, Nov. 30-Dec. 4.",
-        "url": "https://www.irs.gov/newsroom/irs-security-summit-urge-taxpayers-tax-pros-to-pause-verify-report"
+        "title": "IRS announces new resources for the Federal Scholarship Tax Credit",
+        "date": "Dec. 2, 2026",
+        "summary": "The IRS today announced the launch of the new Federal Scholarship Tax Credit (FSTC) Scholarship Granting Organization (SGO) portal and the release of employer FAQs to support the implementation of the FSTC, also known as the Education Freedom Tax Credit.",
+        "url": "https://www.irs.gov/newsroom/irs-announces-new-resources-for-the-federal-scholarship-tax-credit"
       },
       {
-        "title": "Interest rates increase for the first quarter of 2027",
-        "date": "Nov. 24, 2026",
-        "summary": "The Internal Revenue Service today announced that interest rates will increase for the calendar quarter beginning January 1, 2027.",
-        "url": "https://www.irs.gov/newsroom/interest-rates-increase-for-the-first-quarter-of-2027"
+        "title": "IRS marks 10 years of Individual Online Account",
+        "date": "Dec. 2, 2026",
+        "summary": "The Internal Revenue Service today marked a decade of expanded secure self-service of IRS Individual Online Account.",
+        "url": "https://www.irs.gov/newsroom/irs-marks-10-years-of-individual-online-account"
       }
     ],
     "es": [
@@ -34,16 +34,16 @@
         "url": "https://www.irs.gov/es/newsroom/irs-launches-new-mobile-app-expanding-digital-services-for-taxpayers"
       },
       {
-        "title": "El IRS y la Cumbre de Seguridad instan a contribuyentes y profesionales de impuestos a “Pausar. Verificar. Informar”",
-        "date": "30 de noviembre de 2026",
-        "summary": "El Servicio de Impuestos Internos y sus socios de la Cumbre de Seguridad lanzaron hoy la 11.ª edición anual de la Semana Nacional de Seguridad Tributaria, que se lleva a cabo del 30 de noviembre al 4 de diciembre.",
-        "url": "https://www.irs.gov/es/newsroom/irs-security-summit-urge-taxpayers-tax-pros-to-pause-verify-report"
+        "title": "IRS announces new resources for the Federal Scholarship Tax Credit",
+        "date": "Dec. 2, 2026",
+        "summary": "The IRS today announced the launch of the new Federal Scholarship Tax Credit (FSTC) Scholarship Granting Organization (SGO) portal and the release of employer FAQs to support the implementation of the FSTC, also known as the Education Freedom Tax Credit.",
+        "url": "https://www.irs.gov/newsroom/irs-announces-new-resources-for-the-federal-scholarship-tax-credit"
       },
       {
-        "title": "Interest rates increase for the first quarter of 2027",
-        "date": "Nov. 24, 2026",
-        "summary": "The Internal Revenue Service today announced that interest rates will increase for the calendar quarter beginning January 1, 2027.",
-        "url": "https://www.irs.gov/newsroom/interest-rates-increase-for-the-first-quarter-of-2027"
+        "title": "IRS marks 10 years of Individual Online Account",
+        "date": "Dec. 2, 2026",
+        "summary": "The Internal Revenue Service today marked a decade of expanded secure self-service of IRS Individual Online Account.",
+        "url": "https://www.irs.gov/newsroom/irs-marks-10-years-of-individual-online-account"
       }
     ]
   }
