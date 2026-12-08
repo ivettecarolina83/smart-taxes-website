@@ -4,7 +4,7 @@
     "en": "https://www.irs.gov/newsroom",
     "es": "https://www.irs.gov/es/newsroom"
   },
-  "updated_at": "2026-12-04T07:55:24.585Z",
+  "updated_at": "2026-12-08T01:59:02.711Z",
   "locales": {
     "en": [
       {
@@ -14,16 +14,16 @@
         "url": "https://www.irs.gov/newsroom/irs-launches-new-mobile-app-expanding-digital-services-for-taxpayers"
       },
       {
+        "title": "IRS reminder: Get Ready now for 2027 filing season",
+        "date": "Dec. 7, 2026",
+        "summary": "The IRS today urged taxpayers to familiarize themselves with enhanced IRS tools as they prepare now to file 2026 federal income tax returns. This is the second IRS Get Ready reminder for the 2027 filing season.",
+        "url": "https://www.irs.gov/newsroom/irs-reminder-get-ready-now-for-2027-filing-season"
+      },
+      {
         "title": "IRS reminder: Saver’s Match begins in 2027",
         "date": "Dec. 3, 2026",
         "summary": "The IRS reminds eligible low- and moderate-income taxpayers that they can save for retirement beginning in 2027 and earn a federal matching contribution based on those savings. Interested taxpayers should plan ahead to ensure they can take advantage of the Saver’s Match.",
         "url": "https://www.irs.gov/newsroom/irs-reminder-savers-match-begins-in-2027"
-      },
-      {
-        "title": "IRS announces new resources for the Federal Scholarship Tax Credit",
-        "date": "Dec. 2, 2026",
-        "summary": "The IRS today announced the launch of the new Federal Scholarship Tax Credit (FSTC) Scholarship Granting Organization (SGO) portal and the release of employer FAQs to support the implementation of the FSTC, also known as the Education Freedom Tax Credit.",
-        "url": "https://www.irs.gov/newsroom/irs-announces-new-resources-for-the-federal-scholarship-tax-credit"
       }
     ],
     "es": [
@@ -34,16 +34,16 @@
         "url": "https://www.irs.gov/es/newsroom/irs-launches-new-mobile-app-expanding-digital-services-for-taxpayers"
       },
       {
+        "title": "Recordatorio del IRS: Prepárese ahora para la temporada de impuestos de 2027",
+        "date": "7 de diciembre de 2026",
+        "summary": "El IRS instó hoy a los contribuyentes a familiarizarse con las herramientas mejoradas del IRS mientras se preparan para presentar sus declaraciones federales de impuestos sobre los ingresos de 2026.",
+        "url": "https://www.irs.gov/es/newsroom/irs-reminder-get-ready-now-for-2027-filing-season"
+      },
+      {
         "title": "Recordatorio del IRS: El Saver’s Match comienza en 2027",
         "date": "3 de diciembre de 2026",
         "summary": "El IRS les recuerda a los contribuyentes de ingresos bajos y moderados que cumplan con los requisitos que, a partir de 2027, podrán ahorrar para su jubilación y recibir una aportación equivalente federal a base de dichos ahorros. Los contribuyentes interesados deben planificar para asegurarse de poder aprovechar el Saver’s Match (aportaciones equivalentes).",
         "url": "https://www.irs.gov/es/newsroom/irs-reminder-savers-match-begins-in-2027"
-      },
-      {
-        "title": "IRS announces new resources for the Federal Scholarship Tax Credit",
-        "date": "Dec. 2, 2026",
-        "summary": "The IRS today announced the launch of the new Federal Scholarship Tax Credit (FSTC) Scholarship Granting Organization (SGO) portal and the release of employer FAQs to support the implementation of the FSTC, also known as the Education Freedom Tax Credit.",
-        "url": "https://www.irs.gov/newsroom/irs-announces-new-resources-for-the-federal-scholarship-tax-credit"
       }
     ]
   }
