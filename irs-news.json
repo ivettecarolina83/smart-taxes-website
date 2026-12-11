@@ -4,7 +4,7 @@
     "en": "https://www.irs.gov/newsroom",
     "es": "https://www.irs.gov/es/newsroom"
   },
-  "updated_at": "2026-12-09T11:20:13.634Z",
+  "updated_at": "2026-12-11T15:04:31.205Z",
   "locales": {
     "en": [
       {
@@ -14,16 +14,16 @@
         "url": "https://www.irs.gov/newsroom/irs-launches-new-mobile-app-expanding-digital-services-for-taxpayers"
       },
       {
+        "title": "IRS reminder: Taxpayers can correct digital asset reporting errors",
+        "date": "Dec. 11, 2026",
+        "summary": "The Internal Revenue Service today reminded taxpayers they can potentially avoid penalties related to reporting of digital asset income by reviewing and amending previously filed tax returns and paying any additional tax owed.",
+        "url": "https://www.irs.gov/newsroom/irs-reminder-taxpayers-can-correct-digital-asset-reporting-errors"
+      },
+      {
         "title": "IRS updates the form exempt organizations use to report activities outside the US to improve transparency",
         "date": "Dec. 8, 2026",
         "summary": "The Internal Revenue Service today announced changes to the form used by exempt organizations to report activities outside of the United States by country rather than by geographic region.",
         "url": "https://www.irs.gov/newsroom/irs-updates-the-form-exempt-organizations-use-to-report-activities-outside-the-us-to-improve-transparency"
-      },
-      {
-        "title": "IRS reminder: Get Ready now for 2027 filing season",
-        "date": "Dec. 7, 2026",
-        "summary": "The IRS today urged taxpayers to familiarize themselves with enhanced IRS tools as they prepare now to file 2026 federal income tax returns. This is the second IRS Get Ready reminder for the 2027 filing season.",
-        "url": "https://www.irs.gov/newsroom/irs-reminder-get-ready-now-for-2027-filing-season"
       }
     ],
     "es": [
@@ -34,16 +34,16 @@
         "url": "https://www.irs.gov/es/newsroom/irs-launches-new-mobile-app-expanding-digital-services-for-taxpayers"
       },
       {
+        "title": "IRS reminder: Taxpayers can correct digital asset reporting errors",
+        "date": "Dec. 11, 2026",
+        "summary": "The Internal Revenue Service today reminded taxpayers they can potentially avoid penalties related to reporting of digital asset income by reviewing and amending previously filed tax returns and paying any additional tax owed.",
+        "url": "https://www.irs.gov/newsroom/irs-reminder-taxpayers-can-correct-digital-asset-reporting-errors"
+      },
+      {
         "title": "IRS updates the form exempt organizations use to report activities outside the US to improve transparency",
         "date": "Dec. 8, 2026",
         "summary": "The Internal Revenue Service today announced changes to the form used by exempt organizations to report activities outside of the United States by country rather than by geographic region.",
         "url": "https://www.irs.gov/newsroom/irs-updates-the-form-exempt-organizations-use-to-report-activities-outside-the-us-to-improve-transparency"
-      },
-      {
-        "title": "Recordatorio del IRS: Prepárese ahora para la temporada de impuestos de 2027",
-        "date": "7 de diciembre de 2026",
-        "summary": "El IRS instó hoy a los contribuyentes a familiarizarse con las herramientas mejoradas del IRS mientras se preparan para presentar sus declaraciones federales de impuestos sobre los ingresos de 2026.",
-        "url": "https://www.irs.gov/es/newsroom/irs-reminder-get-ready-now-for-2027-filing-season"
       }
     ]
   }
