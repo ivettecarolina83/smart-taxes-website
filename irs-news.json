@@ -4,7 +4,7 @@
     "en": "https://www.irs.gov/newsroom",
     "es": "https://www.irs.gov/es/newsroom"
   },
-  "updated_at": "2026-12-11T15:04:31.205Z",
+  "updated_at": "2026-12-17T22:04:29.994Z",
   "locales": {
     "en": [
       {
@@ -14,16 +14,16 @@
         "url": "https://www.irs.gov/newsroom/irs-launches-new-mobile-app-expanding-digital-services-for-taxpayers"
       },
       {
+        "title": "IRS extends penalty relief for dyed diesel fuel reporting",
+        "date": "Dec. 17, 2026",
+        "summary": "The IRS today announced that it is extending nationwide penalty, reporting and recordkeeping relief for dyed diesel fuel for three months, through March 31, 2027.",
+        "url": "https://www.irs.gov/newsroom/irs-extends-penalty-relief-for-dyed-diesel-fuel-reporting"
+      },
+      {
         "title": "IRS reminder: Taxpayers can correct digital asset reporting errors",
         "date": "Dec. 11, 2026",
         "summary": "The Internal Revenue Service today reminded taxpayers they can potentially avoid penalties related to reporting of digital asset income by reviewing and amending previously filed tax returns and paying any additional tax owed.",
         "url": "https://www.irs.gov/newsroom/irs-reminder-taxpayers-can-correct-digital-asset-reporting-errors"
-      },
-      {
-        "title": "IRS updates the form exempt organizations use to report activities outside the US to improve transparency",
-        "date": "Dec. 8, 2026",
-        "summary": "The Internal Revenue Service today announced changes to the form used by exempt organizations to report activities outside of the United States by country rather than by geographic region.",
-        "url": "https://www.irs.gov/newsroom/irs-updates-the-form-exempt-organizations-use-to-report-activities-outside-the-us-to-improve-transparency"
       }
     ],
     "es": [
@@ -34,16 +34,16 @@
         "url": "https://www.irs.gov/es/newsroom/irs-launches-new-mobile-app-expanding-digital-services-for-taxpayers"
       },
       {
+        "title": "IRS extends penalty relief for dyed diesel fuel reporting",
+        "date": "Dec. 17, 2026",
+        "summary": "The IRS today announced that it is extending nationwide penalty, reporting and recordkeeping relief for dyed diesel fuel for three months, through March 31, 2027.",
+        "url": "https://www.irs.gov/newsroom/irs-extends-penalty-relief-for-dyed-diesel-fuel-reporting"
+      },
+      {
         "title": "IRS reminder: Taxpayers can correct digital asset reporting errors",
         "date": "Dec. 11, 2026",
         "summary": "The Internal Revenue Service today reminded taxpayers they can potentially avoid penalties related to reporting of digital asset income by reviewing and amending previously filed tax returns and paying any additional tax owed.",
         "url": "https://www.irs.gov/newsroom/irs-reminder-taxpayers-can-correct-digital-asset-reporting-errors"
-      },
-      {
-        "title": "IRS updates the form exempt organizations use to report activities outside the US to improve transparency",
-        "date": "Dec. 8, 2026",
-        "summary": "The Internal Revenue Service today announced changes to the form used by exempt organizations to report activities outside of the United States by country rather than by geographic region.",
-        "url": "https://www.irs.gov/newsroom/irs-updates-the-form-exempt-organizations-use-to-report-activities-outside-the-us-to-improve-transparency"
       }
     ]
   }
