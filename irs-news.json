@@ -4,7 +4,7 @@
     "en": "https://www.irs.gov/newsroom",
     "es": "https://www.irs.gov/es/newsroom"
   },
-  "updated_at": "2026-12-17T22:04:29.994Z",
+  "updated_at": "2026-12-22T00:34:42.778Z",
   "locales": {
     "en": [
       {
@@ -14,16 +14,16 @@
         "url": "https://www.irs.gov/newsroom/irs-launches-new-mobile-app-expanding-digital-services-for-taxpayers"
       },
       {
+        "title": "Treasury, IRS issue final rules to protect refundable tax credits from abuse by illegal aliens",
+        "date": "Dec. 21, 2026",
+        "summary": "The Department of the Treasury and the IRS issued final regulations to apply and clarify the federal law regarding the eligibility requirements for taxpayer-funded refundable individual income tax credits, delivering on President Trump’s commitment to enforce our nation’s laws and ensuring tax benefits are reserved for American taxpayers.",
+        "url": "https://www.irs.gov/newsroom/treasury-irs-issue-final-rules-to-protect-refundable-tax-credits-from-abuse-by-illegal-aliens"
+      },
+      {
         "title": "IRS extends penalty relief for dyed diesel fuel reporting",
         "date": "Dec. 17, 2026",
         "summary": "The IRS today announced that it is extending nationwide penalty, reporting and recordkeeping relief for dyed diesel fuel for three months, through March 31, 2027.",
         "url": "https://www.irs.gov/newsroom/irs-extends-penalty-relief-for-dyed-diesel-fuel-reporting"
-      },
-      {
-        "title": "IRS reminder: Taxpayers can correct digital asset reporting errors",
-        "date": "Dec. 11, 2026",
-        "summary": "The Internal Revenue Service today reminded taxpayers they can potentially avoid penalties related to reporting of digital asset income by reviewing and amending previously filed tax returns and paying any additional tax owed.",
-        "url": "https://www.irs.gov/newsroom/irs-reminder-taxpayers-can-correct-digital-asset-reporting-errors"
       }
     ],
     "es": [
@@ -34,16 +34,16 @@
         "url": "https://www.irs.gov/es/newsroom/irs-launches-new-mobile-app-expanding-digital-services-for-taxpayers"
       },
       {
+        "title": "Treasury, IRS issue final rules to protect refundable tax credits from abuse by illegal aliens",
+        "date": "Dec. 21, 2026",
+        "summary": "The Department of the Treasury and the IRS issued final regulations to apply and clarify the federal law regarding the eligibility requirements for taxpayer-funded refundable individual income tax credits, delivering on President Trump’s commitment to enforce our nation’s laws and ensuring tax benefits are reserved for American taxpayers.",
+        "url": "https://www.irs.gov/newsroom/treasury-irs-issue-final-rules-to-protect-refundable-tax-credits-from-abuse-by-illegal-aliens"
+      },
+      {
         "title": "IRS extends penalty relief for dyed diesel fuel reporting",
         "date": "Dec. 17, 2026",
         "summary": "The IRS today announced that it is extending nationwide penalty, reporting and recordkeeping relief for dyed diesel fuel for three months, through March 31, 2027.",
         "url": "https://www.irs.gov/newsroom/irs-extends-penalty-relief-for-dyed-diesel-fuel-reporting"
-      },
-      {
-        "title": "IRS reminder: Taxpayers can correct digital asset reporting errors",
-        "date": "Dec. 11, 2026",
-        "summary": "The Internal Revenue Service today reminded taxpayers they can potentially avoid penalties related to reporting of digital asset income by reviewing and amending previously filed tax returns and paying any additional tax owed.",
-        "url": "https://www.irs.gov/newsroom/irs-reminder-taxpayers-can-correct-digital-asset-reporting-errors"
       }
     ]
   }
