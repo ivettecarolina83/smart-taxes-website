@@ -4,7 +4,7 @@
     "en": "https://www.irs.gov/newsroom",
     "es": "https://www.irs.gov/es/newsroom"
   },
-  "updated_at": "2026-12-29T19:57:08.122Z",
+  "updated_at": "2026-12-31T06:20:19.496Z",
   "locales": {
     "en": [
       {
@@ -14,16 +14,16 @@
         "url": "https://www.irs.gov/newsroom/irs-launches-new-mobile-app-expanding-digital-services-for-taxpayers"
       },
       {
+        "title": "A Historic year of the IRS delivering for American taxpayers",
+        "date": "Dec. 30, 2026",
+        "summary": "The Internal Revenue Service today highlighted its 2026 accomplishments, outlining improvements that delivered better service, faster results, and lower costs for American taxpayers.",
+        "url": "https://www.irs.gov/newsroom/a-historic-year-of-the-irs-delivering-for-american-taxpayers"
+      },
+      {
         "title": "Treasury, IRS issue proposed regulations on new reporting for fiscal sponsorship arrangements",
         "date": "Dec. 29, 2026",
         "summary": "The Department of the Treasury and the Internal Revenue Service today issued proposed regulations that would require public charities serving as fiscal sponsors to report information about certain fiscal sponsorship arrangements on their annual information returns.",
         "url": "https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-new-reporting-for-fiscal-sponsorship-arrangements"
-      },
-      {
-        "title": "IRS sets an increase in the business standard mileage rate to 76.5 cents per mile for 2027",
-        "date": "Dec. 28, 2026",
-        "summary": "The Internal Revenue Service today announced an increase of .5 cents to the optional standard mileage rate for business use of automobiles in 2027, setting the new rate at 76.5 cents per mile.",
-        "url": "https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027"
       }
     ],
     "es": [
@@ -34,16 +34,16 @@
         "url": "https://www.irs.gov/es/newsroom/irs-launches-new-mobile-app-expanding-digital-services-for-taxpayers"
       },
       {
+        "title": "A Historic year of the IRS delivering for American taxpayers",
+        "date": "Dec. 30, 2026",
+        "summary": "The Internal Revenue Service today highlighted its 2026 accomplishments, outlining improvements that delivered better service, faster results, and lower costs for American taxpayers.",
+        "url": "https://www.irs.gov/newsroom/a-historic-year-of-the-irs-delivering-for-american-taxpayers"
+      },
+      {
         "title": "Treasury, IRS issue proposed regulations on new reporting for fiscal sponsorship arrangements",
         "date": "Dec. 29, 2026",
         "summary": "The Department of the Treasury and the Internal Revenue Service today issued proposed regulations that would require public charities serving as fiscal sponsors to report information about certain fiscal sponsorship arrangements on their annual information returns.",
         "url": "https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-new-reporting-for-fiscal-sponsorship-arrangements"
-      },
-      {
-        "title": "IRS sets an increase in the business standard mileage rate to 76.5 cents per mile for 2027",
-        "date": "Dec. 28, 2026",
-        "summary": "The Internal Revenue Service today announced an increase of .5 cents to the optional standard mileage rate for business use of automobiles in 2027, setting the new rate at 76.5 cents per mile.",
-        "url": "https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027"
       }
     ]
   }
